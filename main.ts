@@ -1,0 +1,1 @@
+const f=require('fs'),d=process.env.MAKEFUN_INPUT_DIR||'/input',o=process.env.MAKEFUN_OUTPUT_DIR||'/output',x=f.readdirSync(d)[0],b=f.readFileSync(d+'/'+x);for(let i=0;i<b.length;i++){let c=b[i];if((c>64&&c<91)||(c>96&&c<123))b[i]^=32}f.writeFileSync(o+'/'+x.replace(/\.in$/,'.out'),b)
